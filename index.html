@@ -50,6 +50,17 @@
     </div>
   </section>
 
+
+  <section class="stats-strip" aria-label="Highlights">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-4"><strong>6</strong><span>months at SAP</span></div>
+        <div class="col-4"><strong>A3</strong><span>AI: Theory to Practice</span></div>
+        <div class="col-4"><strong>3</strong><span>projects built</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section-pad" id="about">
     <div class="container">
       <h2 class="section-title">About me</h2>
@@ -150,6 +161,54 @@
       <div class="no-results d-none" id="noResults">
         <p>No projects found.</p>
         <button class="btn btn-outline-dark" type="button" id="resetFilters">Reset filters</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="featured">
+    <div class="container">
+      <h2 class="section-title">Featured projects</h2>
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div id="featuredCarousel" class="carousel slide" aria-label="Featured projects">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner rounded-4">
+        <div class="carousel-item active">
+          <img src="assets/theatre.jpg" class="d-block w-100" alt="Theatre stage lit by spotlights above rows of red seats">
+          <div class="carousel-caption bg-dark bg-opacity-75 rounded-3">
+            <h3>Theatre Project</h3>
+            <p>3rd year website project.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets/shopping-cart.jpg" class="d-block w-100" alt="Illustration of a shopping cart">
+          <div class="carousel-caption bg-dark bg-opacity-75 rounded-3">
+            <h3>Shopping Cart</h3>
+            <p>2nd year online shop project.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets/rent-prices.jpg" class="d-block w-100" alt="Infographic of the cheapest and most expensive rent prices by area (source: daft.ie)">
+          <div class="carousel-caption bg-dark bg-opacity-75 rounded-3">
+            <h3>Rent Prices Project</h3>
+            <p>Group project on rent prices.</p>
+          </div>
+        </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
