@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marcus</title>
+<title>Submission details</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB">
 <link href="css/style.css" rel="stylesheet"></head>
 <body><main class="container py-5">
@@ -12,6 +12,8 @@
 <li>Navbar (responsive, collapsing, sticky-top)</li>
 <li>Buttons and button group</li>
 <li>Cards (project cards)</li>
+<li>Carousel (featured projects)</li>
+<li>Statistics strip (highlights under the hero)</li>
 <li>Modal (project details modal and contact modal)</li>
 <li>Accordion (education and module grades)</li>
 <li>Forms: form controls, select, textarea, checkbox, validation feedback</li>
@@ -23,6 +25,16 @@
 <li>Project filter by category with live search, dynamic result count and &ldquo;no results&rdquo; message with reset</li>
 <li>Project modal content filled dynamically from data attributes</li>
 <li>Contact form validation (checkValidity) with personalised confirmation message built using FormData</li>
+</ul>
+<h2 class="h4 mt-4">UX design decisions</h2>
+<ul>
+<li><strong>Consistency:</strong> one colour palette, one card style and the same feature tiles across every section.</li>
+<li><strong>Visual hierarchy:</strong> the hero comes first, then clear section headings, so visitors can scan the page quickly.</li>
+<li><strong>Navigation:</strong> a sticky navbar links to every section, and a Contact me button opens a modal from the hero.</li>
+<li><strong>Feedback:</strong> the project filter shows a live result count and a no-results message; the contact form shows errors next to each field and a clear confirmation.</li>
+<li><strong>Progressive disclosure:</strong> grades sit in an accordion and project details open in a modal, so the page isn&rsquo;t overloaded.</li>
+<li><strong>Accessibility:</strong> alt text on images, labelled form fields, visible focus and a heading structure.</li>
+<li><strong>Responsive design:</strong> the Bootstrap grid stacks columns on phones and tablets.</li>
 </ul>
 <p><a href="index.html">Back to portfolio</a></p>
 </main></body></html>
