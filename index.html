@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Online CV and portfolio of Marcus Lapsley-Clarke.">
+  <title>Marcus Lapsley-Clarke &middot; Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB">
+  <link href="css/style.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light site-nav sticky-top" aria-label="Primary navigation">
+  <div class="container">
+    <a class="navbar-brand" href="#top">Marcus Lapsley-Clarke</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+  <section class="home-hero">
+    <div class="container">
+      <div class="row align-items-center hero-row">
+        <div class="col-lg-6 py-5 pe-lg-5">
+          <p class="eyebrow">COMPUTING WITH MACHINE LEARNING &amp; AI</p>
+          <h1>Hi, I&rsquo;m <em>Marcus Lapsley-Clarke.</em></h1>
+          <p class="lead hero-lead">Computing student with a SAP internship behind me, building responsive websites and data-driven projects.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a class="btn btn-accent btn-lg" href="#projects">See my projects</a>
+            <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">Contact me</button>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="assets/profile.png" class="img-fluid rounded-4" alt="Photo of Marcus Lapsley-Clarke">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="about">
+    <div class="container">
+      <h2 class="section-title">About me</h2>
+      <div class="row g-4">
+        <div class="col-md-6"><p class="lead">I&rsquo;m Marcus, a computing student at TU Dublin who has completed a six-month internship at SAP and enjoys turning ideas into clear, usable websites.</p></div>
+        <div class="col-md-6"><p>My projects range from a theatre website and an online shopping cart to a group project on rent prices, and I care about good design and user experience.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="education">
+    <div class="container">
+      <h2 class="section-title">Education and module grades</h2>
+      <p>BSc (Hons) in Computing with Machine Learning/Artificial Intelligence (TU862), TU Dublin, Tallaght</p>
+      <div class="accordion" id="eduAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year1" aria-expanded="false" aria-controls="year1">Year 1</button>
+          </h3>
+          <div id="year1" class="accordion-collapse collapse" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">Computer Architecture &ndash; C+<br>Critical Skills Development &ndash; B+<br>Business &amp; Information Systems &ndash; B-<br>Software Development 1 &ndash; C+<br>Visual Design &amp; User Experience &ndash; B-<br>Social Media Communications &ndash; C<br>Database Fundamentals &ndash; C+<br>Operating Systems Fundamentals &ndash; B-<br>Software Development 2 &ndash; D<br>Object Oriented Systems Analysis &ndash; C</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year2" aria-expanded="false" aria-controls="year2">Year 2</button>
+          </h3>
+          <div id="year2" class="accordion-collapse collapse" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">Advanced Database Technologies &ndash; B<br>Discrete Mathematics 2 &ndash; C<br>Network Fundamentals &ndash; C<br>Software Quality Assurance and Testing &ndash; B<br>Software Development 3 &ndash; C<br>Client-side Web Development &ndash; C<br>Database Admin &amp; Analysis &ndash; C+<br>Management Science &ndash; C<br>Routing &amp; Switching Essentials &ndash; C<br>Project &ndash; B+<br>Information Security &ndash; C<br>Software Development 4 &ndash; C</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#year3" aria-expanded="true" aria-controls="year3">Year 3</button>
+          </h3>
+          <div id="year3" class="accordion-collapse collapse show" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">Operating Systems &ndash; D<br>AI: Theory to Practice &ndash; A3<br>Big Data Technologies &ndash; B3<br>Server-side Web Development &ndash; C3<br>Digital Transformation &ndash; A3<br>Experiential Learning (SAP internship) &ndash; Pass</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year4" aria-expanded="false" aria-controls="year4">Year 4</button>
+          </h3>
+          <div id="year4" class="accordion-collapse collapse" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">Data Visualisation &ndash; in progress</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="btn-group" role="group" aria-label="Filter projects">
+        <button class="btn btn-dark active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="btn btn-outline-dark" type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button class="btn btn-outline-dark" type="button" data-filter="data" aria-pressed="false">Data</button>
+      </div>
+      <label for="projectSearch">Search projects</label>
+      <input class="form-control" id="projectSearch" type="search">
+      <p id="resultCount" role="status" aria-live="polite"></p>
+      <div class="row g-4" id="projectGrid">
+      <div class="col-md-6 col-xl-4 project-item" data-category="web" data-search="theatre project web 3rd year html, css, bootstrap, javascript">
+        <article class="destination-card h-100">
+          <div class="destination-image"><img src="assets/cliffs.svg" alt="Illustration for Theatre Project"></div>
+          <div class="destination-body">
+            <h3>Theatre Project</h3>
+            <p>A responsive theatre website where visitors browse shows, see dates and read about each production. (3rd year)</p>
+            <button class="btn btn-outline-dark detail-button" type="button" data-bs-toggle="modal" data-bs-target="#projectModal"
+                    data-title="Theatre Project" data-description="A responsive theatre website where visitors browse shows, see dates and read about each production." data-tech="HTML, CSS, Bootstrap, JavaScript" data-image="assets/cliffs.svg">View details</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4 project-item" data-category="web" data-search="shopping cart web 2nd year html, css, javascript">
+        <article class="destination-card h-100">
+          <div class="destination-image"><img src="assets/connemara.svg" alt="Illustration for Shopping Cart"></div>
+          <div class="destination-body">
+            <h3>Shopping Cart</h3>
+            <p>An online shop where users add products to a cart and review their basket before checkout. (2nd year)</p>
+            <button class="btn btn-outline-dark detail-button" type="button" data-bs-toggle="modal" data-bs-target="#projectModal"
+                    data-title="Shopping Cart" data-description="An online shop where users add products to a cart and review their basket before checkout." data-tech="HTML, CSS, JavaScript" data-image="assets/connemara.svg">View details</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4 project-item" data-category="data" data-search="rent prices project data 4th year data visualisation, group project">
+        <article class="destination-card h-100">
+          <div class="destination-image"><img src="assets/kerry.svg" alt="Illustration for Rent Prices Project"></div>
+          <div class="destination-body">
+            <h3>Rent Prices Project</h3>
+            <p>A group project that explores rent prices and presents the findings as clear visualisations. (4th year)</p>
+            <button class="btn btn-outline-dark detail-button" type="button" data-bs-toggle="modal" data-bs-target="#projectModal"
+                    data-title="Rent Prices Project" data-description="A group project that explores rent prices and presents the findings as clear visualisations." data-tech="Data Visualisation, group project" data-image="assets/kerry.svg">View details</button>
+          </div>
+        </article>
+      </div>
+      </div>
+      <div class="no-results d-none" id="noResults">
+        <p>No projects found.</p>
+        <button class="btn btn-outline-dark" type="button" id="resetFilters">Reset filters</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="experience">
+    <div class="container">
+      <h2 class="section-title">Work experience</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <article class="feature-tile h-100">
+            <h3>IXP Support Engineer (Intern), SAP</h3>
+            <p>February &ndash; August 2026. A six-month internship in SAP&rsquo;s IXP support team, completed as my third-year Experiential Learning module. I helped customers with their issues, took part in meetings and worked day to day with the support team.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills and achievements</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="feature-tile h-100">
+            <h3>Technical skills</h3>
+            <p>HTML, CSS, Bootstrap, JavaScript, server-side web development, big data technologies and machine learning.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="feature-tile h-100">
+            <h3>Achievements</h3>
+            <p>A3 grades in AI: Theory to Practice and Digital Transformation, and a completed six-month SAP internship.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="feature-tile h-100">
+            <h3>Professional skills</h3>
+            <p>Customer support, problem solving and teamwork from my IXP support role.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="contact">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <div class="form-panel">
+            <h2>Contact me</h2>
+            <p>Fields marked * are required.</p>
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="fullName">Full name *</label>
+                  <input class="form-control" id="fullName" name="fullName" type="text" minlength="2" required>
+                  <div class="invalid-feedback">Enter at least 2 characters.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email *</label>
+                  <input class="form-control" id="email" name="email" type="email" required>
+                  <div class="invalid-feedback">Enter a valid email.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="subject">Subject *</label>
+                  <select class="form-select" id="subject" name="subject" required>
+                    <option value="">Choose a subject</option>
+                    <option>Job opportunity</option>
+                    <option>Project enquiry</option>
+                    <option>General question</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message *</label>
+                  <textarea class="form-control" id="message" name="message" rows="5" minlength="10" required></textarea>
+                  <div class="invalid-feedback">Enter at least 10 characters.</div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" id="consent" name="consent" type="checkbox" required>
+                    <label class="form-check-label" for="consent">I agree to be contacted *</label>
+                    <div class="invalid-feedback">You must agree before sending.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-accent">Send message</button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccess" class="alert alert-success d-none mt-4" role="status" tabindex="-1"></div>
+          </div>
+        </div>
+        <aside class="col-lg-5">
+          <h2>Other ways to connect</h2>
+          <p>Email: <a href="mailto:marcuslapsleyclarke17@gmail.com">marcuslapsleyclarke17@gmail.com</a></p>
+          <p>Phone: 0873208462</p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/marcuslapsleyclarke/">linkedin.com/in/marcuslapsleyclarke</a></p>
+          <p>GitHub: <a href="https://github.com/MarcusLC">github.com/MarcusLC</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="hobbies">
+    <div class="container">
+      <h2 class="section-title">Hobbies and interests</h2>
+      <div class="row g-4">
+      <div class="col-md-4">
+        <article class="feature-tile h-100">
+          <h3>Gym</h3>
+          <p>Training regularly to stay active and keep a good routine.</p>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="feature-tile h-100">
+          <h3>Building computers</h3>
+          <p>Choosing parts and putting PCs together myself.</p>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="feature-tile h-100">
+          <h3>Video games</h3>
+          <p>Playing in my spare time to unwind.</p>
+        </article>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom"><span>&copy; 2026 Marcus Lapsley-Clarke</span></div>
+  </div>
+</footer>
+
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+      <img id="projectModalImage" class="img-fluid rounded-3" alt="">
+      <h2 class="h4 mt-3" id="projectModalTitle"></h2>
+      <p id="projectModalDescription"></p>
+      <p id="projectModalTech"></p>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+      <h2 class="h4 mt-3" id="contactModalTitle">Contact me</h2>
+      <p>Email: <a href="mailto:marcuslapsleyclarke17@gmail.com">marcuslapsleyclarke17@gmail.com</a></p>
+      <p>Phone: 0873208462</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/marcuslapsleyclarke/">linkedin.com/in/marcuslapsleyclarke</a></p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Stylised illustration of connemara">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9abcc4"/><stop offset="1" stop-color="#dbe5d0"/></linearGradient><linearGradient id="lake" x2="0" y2="1"><stop stop-color="#669da1"/><stop offset="1" stop-color="#264d5a"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#sky)"/><circle cx="930" cy="140" r="62" fill="#fff2c1" opacity=".75"/>
+<path d="M0 440 L150 350 L260 405 L430 255 L620 414 L770 302 L900 385 L1060 240 L1200 365 V760 H0Z" fill="#6e9187" opacity=".62"/>
+<path d="M0 505 L190 424 L325 480 L490 360 L640 468 L825 383 L1035 466 L1200 403 V760 H0Z" fill="#6e9187"/>
+<path d="M0 565 C200 515 310 565 475 510 S825 530 1200 505 V760 H0Z" fill="#466f62"/>
+<path d="M0 555 C270 575 490 550 740 565 S1020 575 1200 550 V760 H0Z" fill="url(#lake)" opacity=".94"/><path d="M240 610 Q490 590 760 618" fill="none" stroke="#d5e2d8" stroke-width="4" opacity=".4"/>
+<path d="M0 740 C260 700 450 725 680 712 S990 720 1200 690 V760 H0Z" fill="#163e3c" opacity=".22"/>
+</svg>
