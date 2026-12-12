@@ -1,7 +1,3 @@
-// Portfolio JavaScript. Bootstrap supplies the navbar, modals and accordion.
-// This file is our own code: (1) project filter + live search with result count,
-// (2) modal content filled from data attributes, (3) contact form validation + feedback.
-
 document.addEventListener('DOMContentLoaded', function () {
   // 1. Project filters and live search
   const cards = Array.from(document.querySelectorAll('.project-item'));
@@ -59,7 +55,7 @@ document.addEventListener('DOMContentLoaded', function () {
       document.getElementById('projectModalTech').textContent = button.dataset.tech;
       const image = document.getElementById('projectModalImage');
       image.src = button.dataset.image;
-      image.alt = 'Illustration of ' + button.dataset.title;
+      image.alt = 'Image for ' + button.dataset.title;
     });
   }
 
